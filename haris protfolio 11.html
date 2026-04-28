@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Haris Khan | Electrical Commissioning Engineer</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+}
+
+/* NAV */
+nav {
+    position: sticky;
+    top: 0;
+    background: #020617;
+    padding: 12px;
+    text-align: center;
+    z-index: 999;
+}
+
+nav a {
+    margin: 0 12px;
+    color: #38bdf8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HERO */
+header {
+    text-align: center;
+    padding: 90px 20px;
+    background: linear-gradient(135deg, #020617, #1e293b);
+    animation: fadeIn 1s ease-in;
+}
+
+header h1 {
+    font-size: 3em;
+}
+
+header p {
+    max-width: 700px;
+    margin: auto;
+    color: #94a3b8;
+}
+
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #020617;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #0ea5e9;
+}
+
+/* SECTIONS */
+section {
+    padding: 60px 20px;
+    max-width: 1100px;
+    margin: auto;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: slideUp 1s ease forwards;
+}
+
+section:nth-child(2) { animation-delay: 0.2s; }
+section:nth-child(3) { animation-delay: 0.4s; }
+section:nth-child(4) { animation-delay: 0.6s; }
+
+@keyframes slideUp {
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h2 {
+    color: #38bdf8;
+    margin-bottom: 20px;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: #020617;
+    padding: 20px;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #0b1220;
+}
+
+/* IMAGE BOX */
+.img-box {
+    height: 160px;
+    border-radius: 10px;
+    background: #1e293b;
+    margin-bottom: 15px;
+    overflow: hidden;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    color: #94a3b8;
+}
+
+/* FADE */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#about">About</a>
+<a href="#expertise">Expertise</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header>
+<h1>Haris Khan</h1>
+<p>Grid & Substation Commissioning Engineer | 380kV Systems | IEC 61850 | SCADA Specialist</p>
+
+<a class="btn" href="https://www.linkedin.com/in/engr-haris-khan/" target="_blank">LinkedIn</a>
+<a class="btn" href="#">Download CV</a>
+</header>
+
+<section id="about">
+<h2>About Me</h2>
+<p>
+Electrical Engineer with 9+ years of experience in high-voltage substations, industrial plants, and power infrastructure projects across Saudi Arabia.
+Specialized in commissioning, protection systems, and grid automation.
+</p>
+</section>
+
+<section id="expertise">
+<h2>Core Expertise</h2>
+<div class="grid">
+
+<div class="card">⚡ 380kV GIS Commissioning</div>
+<div class="card">🔌 Protection Relay Testing</div>
+<div class="card">🧠 IEC 61850 Integration</div>
+<div class="card">📡 SCADA / SAS Systems</div>
+
+</div>
+</section>
+
+<section id="projects">
+<h2>Key Projects</h2>
+<div class="grid">
+
+<div class="card">
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1581091870622-1e7f1f4c9a66" />
+</div>
+<h3>380kV GIS Substation</h3>
+<p>Commissioning & energization under National Grid standards.</p>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1581091215367-59ab6a1a5f7d" />
+</div>
+<h3>Power Grid Automation</h3>
+<p>IEC 61850 based SAS integration with multi-vendor IEDs.</p>
+</div>
+
+<div class="card">
+<div class="img-box">
+<img src="https://images.unsplash.com/photo-1581092334491-3f3f6c1b3d66" />
+</div>
+<h3>Industrial Electrical Systems</h3>
+<p>SWCC, SABIC & oil & gas infrastructure projects.</p>
+</div>
+
+</div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+
+<div class="card">
+<h3>Commissioning Engineer – National Grid (ISEC)</h3>
+<p>380kV GIS, protection systems, SCADA validation</p>
+</div>
+
+<div class="card">
+<h3>Supervision Engineer – SEC Projects</h3>
+<p>Smart RMU installation and distribution automation</p>
+</div>
+
+<div class="card">
+<h3>Project Engineer – Kafaa Arabia</h3>
+<p>Construction & electrical infrastructure delivery</p>
+</div>
+
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: harisgcp@gmail.com</p>
+<p>Phone: +966 563632844</p>
+<p>Location: Saudi Arabia</p>
+</section>
+
+<footer>
+<p>© 2026 Haris Khan | Electrical Commissioning Engineer</p>
+</footer>
+
+</body>
+</html>
